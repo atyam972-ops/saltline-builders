@@ -1,0 +1,12 @@
+node_modules
+.next
+out
+data
+shots
+portfolio-pack
+freebuff-sites-build
+.open-next
+.wrangler
+.vercel
+.env*
+*.log

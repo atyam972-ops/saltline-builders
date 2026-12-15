@@ -1,0 +1,23 @@
+# Dependencies and build output
+node_modules
+.next
+out
+*.tsbuildinfo
+
+# Local data and scratch screenshots
+data
+shots
+*.log
+.DS_Store
+
+# Secrets — never commit
+.env
+.env.local
+.env.*.local
+!.env.example
+
+# Deploy tooling
+/freebuff-sites-build/
+/.open-next/
+/.wrangler/
+.vercel
